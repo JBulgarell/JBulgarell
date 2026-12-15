@@ -31,19 +31,14 @@ Engenheiro de Produção com pós-graduação em Engenharia de Dados pela PUC. A
 
 Robô feito com **Power Automate Desktop** que lança as notas fiscais diretamente no site da Strada, no lugar da digitação manual. Ele lê os dados, preenche e registra cada nota e marca o que já foi concluído. Resultado: [X notas por dia / X horas economizadas por semana].
 
-[![Ver repositório](https://img.shields.io/badge/Ver_repositório-181717?style=flat&logo=github&logoColor=white)](https://github.com/JBulgarell/nome-do-repo-1)
-
 ### Arquitetura e implementação do Data Lake e do Databricks em Transportes
 
 Desenho e implementação da estrutura de **Data Lake** e do **Databricks** dentro da área de Transportes, para centralizar e tratar os dados usados em análises e relatórios. Resultado: [descreva o ganho, como atualização automática dos dados ou redução de trabalho manual].
 
-[![Ver repositório](https://img.shields.io/badge/Ver_repositório-181717?style=flat&logo=github&logoColor=white)](https://github.com/JBulgarell/nome-do-repo-2)
 
 ### Leitura e registro de PDFs do prestador de serviço e do cliente
 
 Projeto em **Python** que usa bibliotecas de leitura de PDF para extrair e registrar as informações dos documentos do prestador de serviço e do cliente, sem conferência manual. Resultado: [X documentos processados / X horas economizadas].
-
-[![Ver repositório](https://img.shields.io/badge/Ver_repositório-181717?style=flat&logo=github&logoColor=white)](https://github.com/JBulgarell/nome-do-repo-3)
 
 ---
 
