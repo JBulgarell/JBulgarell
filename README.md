@@ -27,9 +27,8 @@ Engenheiro de Produção com pós-graduação em Engenharia de Dados pela PUC. A
 
 ##  Projetos em destaque
 
-### Automação do Lançamento de Notas Fiscais na Strada
-
-Desenvolvimento de uma solução de **RPA (Robotic Process Automation)** utilizando **Power Automate Desktop** para automatizar o lançamento de notas fiscais na plataforma Strada, eliminando a necessidade de preenchimento manual.
+### Automação do Lançamento de descontos 
+Desenvolvimento de uma solução de **RPA (Robotic Process Automation)** utilizando **Power Automate Desktop** para automatizar o lançamento de descontos na plataforma, eliminando a necessidade de preenchimento manual.
 
 A automação realiza a leitura dos dados, o preenchimento dos campos, o registro das notas fiscais e o controle dos lançamentos concluídos, garantindo maior agilidade, padronização e confiabilidade ao processo.
 
@@ -58,12 +57,8 @@ A implementação permitiu reduzir a dependência de processos manuais e estabel
 ---
 
 ### Automação da Leitura e Registro de Documentos PDF
-
-Desenvolvimento de uma solução em **Python** para automatizar a leitura, extração e registro de informações de documentos PDF enviados por prestadores de serviços e clientes.
-
-A solução utiliza bibliotecas especializadas para identificar e extrair os dados relevantes dos documentos, estruturando as informações para registro e posterior utilização nos processos operacionais.
-
-A automação substitui atividades repetitivas de leitura, conferência e digitação manual, proporcionando maior produtividade, padronização e agilidade no processamento documental.
+Desenvolvimento de uma solução em Python, executada no Databricks, para automatizar a leitura, extração, tratamento e registro de informações de documentos PDF enviados por prestadores de serviços e clientes.
+A solução utiliza PyMuPDF e Tesseract OCR para extrair dados de PDFs digitais e digitalizados, identificando automaticamente informações cadastrais, fiscais, tributárias e financeiras. Por meio da integração com o SharePoint, os documentos são acessados e processados automaticamente, com os dados estruturados e registrados em uma planilha Excel, utilizando OpenPyXL. O processo também contempla a identificação de arquivos já processados, evitando duplicidades e permitindo o reprocessamento quando necessário.
 
 ## Resultados alcançados:
 - ✅ Processamento automatizado de aproximadamente **300 documentos PDF**.
