@@ -25,21 +25,51 @@ Engenheiro de Produção com pós-graduação em Engenharia de Dados pela PUC. A
 
 ---
 
-## 💎 Projetos em destaque
+##  Projetos em destaque
 
-### Automação do lançamento de notas fiscais no site da Strada
+### Automação do Lançamento de Notas Fiscais na Strada
 
-Robô feito com **Power Automate Desktop** que lança as notas fiscais diretamente no site da Strada, no lugar da digitação manual. Ele lê os dados, preenche e registra cada nota e marca o que já foi concluído. Resultado: [X notas por dia / X horas economizadas por semana].
+Desenvolvimento de uma solução de **RPA (Robotic Process Automation)** utilizando **Power Automate Desktop** para automatizar o lançamento de notas fiscais na plataforma Strada, eliminando a necessidade de preenchimento manual.
 
-### Arquitetura e implementação do Data Lake e do Databricks em Transportes
+A automação realiza a leitura dos dados, o preenchimento dos campos, o registro das notas fiscais e o controle dos lançamentos concluídos, garantindo maior agilidade, padronização e confiabilidade ao processo.
 
-Desenho e implementação da estrutura de **Data Lake** e do **Databricks** dentro da área de Transportes, para centralizar e tratar os dados usados em análises e relatórios. Resultado: [descreva o ganho, como atualização automática dos dados ou redução de trabalho manual].
+## Resultados alcançados:
+- ✅ Aproximadamente **500 lançamentos automatizados por dia**.
+- ✅ Economia de **40 horas de trabalho manual por semana**.
+- ✅ Redução de atividades repetitivas e maior eficiência operacional.
 
+---
 
-### Leitura e registro de PDFs do prestador de serviço e do cliente
+### Arquitetura e Implementação do Data Lake e Databricks na Área de Transportes
 
-Projeto em **Python** que usa bibliotecas de leitura de PDF para extrair e registrar as informações dos documentos do prestador de serviço e do cliente, sem conferência manual. Resultado: [X documentos processados / X horas economizadas].
+Planejamento, estruturação e implementação da arquitetura de dados utilizando **Azure Data Lake e Databricks**, com o objetivo de centralizar, integrar, transformar e disponibilizar dados para análises, relatórios e soluções de Business Intelligence na área de Transportes.
 
+Desenvolvimento de rotinas automatizadas de processamento e transformação de dados, utilizando **Python, PySpark e SQL**, com execução por meio de **Jobs e Pipelines agendados no Databricks**.
+
+A implementação permitiu reduzir a dependência de processos manuais e estabelecer uma estrutura centralizada de dados tratados, possibilitando que os novos dashboards e relatórios de **Power BI** sejam conectados diretamente às bases disponibilizadas no Data Lake.
+
+## Resultados alcançados:
+- ✅ Automatização da maior parte das rotinas de processamento de dados, sem necessidade de intervenção manual.
+- ✅ Implementação de **Jobs e Pipelines agendados**, garantindo a execução recorrente dos processos.
+- ✅ Centralização e padronização das bases de dados utilizadas pela área de Transportes.
+- ✅ Integração dos novos dashboards de **Power BI** diretamente às bases tratadas no Data Lake.
+- ✅ Redução de atividades manuais de atualização e tratamento de dados, aumentando a confiabilidade e a disponibilidade das informações.
+
+---
+
+### Automação da Leitura e Registro de Documentos PDF
+
+Desenvolvimento de uma solução em **Python** para automatizar a leitura, extração e registro de informações de documentos PDF enviados por prestadores de serviços e clientes.
+
+A solução utiliza bibliotecas especializadas para identificar e extrair os dados relevantes dos documentos, estruturando as informações para registro e posterior utilização nos processos operacionais.
+
+A automação substitui atividades repetitivas de leitura, conferência e digitação manual, proporcionando maior produtividade, padronização e agilidade no processamento documental.
+
+## Resultados alcançados:
+- ✅ Processamento automatizado de aproximadamente **300 documentos PDF**.
+- ✅ Economia de **6 horas de trabalho manual por dia**.
+- ✅ Redução do esforço operacional na extração e no registro das informações.
+- ✅ Maior padronização e organização dos dados extraídos.
 ---
 
 ## 🛠️ Ferramentas
