@@ -33,7 +33,7 @@ Desenvolvimento de uma solução de **RPA (Robotic Process Automation)** utiliza
 A automação realiza a leitura dos dados, o preenchimento dos campos, o registro das notas fiscais e o controle dos lançamentos concluídos, garantindo maior agilidade, padronização e confiabilidade ao processo.
 
 ## Resultados alcançados:
-- ✅ Aproximadamente **500 lançamentos automatizados por dia**.
+- ✅ Aproximadamente **200 lançamentos automatizados por dia**.
 - ✅ Economia de **40 horas de trabalho manual por semana**.
 - ✅ Redução de atividades repetitivas e maior eficiência operacional.
 
