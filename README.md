@@ -4,7 +4,7 @@
 
 ### Analista de Dados e Otimização | Engenharia de Dados | Automação de Processos
 
-**Python · Databricks · Data Lake · Power BI · Azure · Power Automate Desktop · JavaScript · JSON**
+**Python · Databricks · Data Lake · SQL  · Power BI · Azure · Power Automate Desktop · JavaScript · JSON**
 
 Engenheiro de Produção com pós-graduação em Engenharia de Dados pela PUC. Atuo na otimização de processos, na construção de estruturas de dados e na automação de tarefas manuais para ganhar tempo, reduzir erros e dar mais confiabilidade às informações.
 
@@ -75,6 +75,7 @@ A automação substitui atividades repetitivas de leitura, conferência e digita
 ## 🛠️ Ferramentas
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=flat&logo=json&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
