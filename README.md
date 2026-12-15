@@ -1,6 +1,7 @@
 <div align="center">
-
-<img src="./assets/banner.svg" alt="José Bulgarell" width="100%">
+  
+<img src="./banner.svg" width="100%" alt="José Bulgarelli - Analista de Dados e Otimização"/>
+</div>
 
 ### Analista de Dados e Otimização | Engenharia de Dados | Automação de Processos
 
